@@ -35,10 +35,10 @@ I'm focused on the intersection of AI and accessibility, creating intelligent sy
 - Deploy AI at the edge for instant responsiveness
 - Automate complex workflows with agentic AI patterns
 
-## 📫 Let's Connect
+## 📫 Let's Connect: mailto:daniel.krda@hotmail.com
 
 Feel free to explore my repositories and reach out if you're interested in collaborating on AI-powered solutions, computer vision projects, or building the next generation of accessible technology.
-mailto:daniel.krda@hotmail.com
+
 ---
 
 **Happy coding! 🔧**
