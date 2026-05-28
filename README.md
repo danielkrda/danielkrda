@@ -1,4 +1,4 @@
-# Daniel Krda
+# Daniel Kuroda
 
 Welcome to my GitHub profile! I'm passionate about building cutting-edge AI and computer vision solutions with a focus on accessibility, performance, and scalability.
 
@@ -38,7 +38,7 @@ I'm focused on the intersection of AI and accessibility, creating intelligent sy
 ## 📫 Let's Connect
 
 Feel free to explore my repositories and reach out if you're interested in collaborating on AI-powered solutions, computer vision projects, or building the next generation of accessible technology.
-
+mailto:daniel.krda@hotmail.com
 ---
 
 **Happy coding! 🔧**
